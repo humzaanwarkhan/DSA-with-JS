@@ -1,0 +1,6 @@
+(,),[,],{,}
+(,{,[,],},)
+
+1. length must be even for these brackets.
+2. in case of (,); index should be consecutive, in case of other brackets between them, the difference between closing and starting bracket must be evem as well, example: ({[]})
+
